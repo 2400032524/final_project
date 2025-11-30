@@ -1,0 +1,466 @@
+{
+  "nav": {
+    "home": "Home",
+    "crops": "Crops",
+    "help": "Help",
+    "weather": "Weather"
+  },
+  "home": {
+    "welcome": "Welcome to AgriGo",
+    "empoweringFarmers": "Empowering Farmers with Technology",
+    "joinCommunity": "Join our community to access agricultural resources, connect with experts, and get weather-based crop recommendations.",
+    "signUpNow": "Sign Up Now",
+    "exploreContent": "Explore Content",
+    "adminDashboard": "Admin Dashboard",
+    "managePlatform": "Manage platform content, oversee user interactions, and ensure data accuracy for the AgriGo community.",
+    "adminPanel": "Admin Panel",
+    "viewReports": "View Reports",
+    "farmManagementHub": "Your Farm Management Hub",
+    "personalizedResources": "Access personalized farming resources, track your farm tasks, and connect with agricultural experts.",
+    "myFarmDashboard": "My Farm Dashboard",
+    "checkWeather": "Check Weather",
+    "expertPortal": "Agricultural Expert Portal",
+    "shareKnowledge": "Share your knowledge, answer farmer questions, and contribute to the agricultural community.",
+    "expertDashboard": "Expert Dashboard",
+    "answerQuestions": "Answer Questions",
+    "exploreKnowledge": "Explore Agricultural Knowledge",
+    "learnPractices": "Learn about farming practices, explore crop information, and engage with the agricultural community.",
+    "exploreCrops": "Explore Crops",
+    "getHelp": "Get Help",
+    "quickStats": {
+      "cropsInfo": "Crops Information",
+      "languagesSupported": "Languages Supported",
+      "weatherUpdates": "Weather Updates",
+      "expertNetwork": "Expert Network"
+    },
+    "features": {
+      "cropInfo": "Crop Information",
+      "cropInfoDesc": "Access detailed information about various crops, growing conditions, and best practices. Learn about soil requirements, water management, and disease prevention.",
+      "viewCrops": "View Crops →",
+      "weather": "Weather Updates",
+      "weatherDesc": "Get real-time weather updates and forecasts for better farming decisions. Plan your activities based on accurate weather predictions.",
+      "checkWeather": "Check Weather →",
+      "help": "Expert Help",
+      "helpDesc": "Connect with agricultural experts and get answers to your farming questions. Our community of experts is here to help you succeed.",
+      "askExperts": "Ask Experts →",
+      "voice": "Voice Assistant",
+      "voiceDesc": "Use voice commands in your preferred language for easy access to information. Perfect for farmers who prefer speaking over typing.",
+      "tryVoice": "Try Voice Assistant"
+    },
+    "tips": {
+      "title": "Agriculture Tips & Insights",
+      "sustainableFarming": "Sustainable Farming",
+      "sustainableDesc": "Practice sustainable agriculture to protect the environment and ensure long-term productivity.",
+      "waterConservation": "Water Conservation",
+      "waterDesc": "Implement efficient irrigation methods to save water and reduce costs.",
+      "pestManagement": "Pest Management",
+      "pestDesc": "Use integrated pest management techniques for effective and eco-friendly pest control.",
+      "cropRotation": "Crop Rotation",
+      "cropDesc": "Rotate crops to maintain soil health and prevent disease buildup."
+    }
+  },
+  "crops": {
+    "title": "Crop Information",
+    "search": "Search crops...",
+    "filter": "Filter by type",
+    "noResults": "No crops found"
+  },
+  "help": {
+    "title": "Farmer Help Center",
+    "askQuestion": "Ask a Question",
+    "questionPlaceholder": "Type your question here...",
+    "submit": "Submit Question",
+    "recentQuestions": "Recent Questions",
+    "answers": "Answers",
+    "category": "Category",
+    "askedQuestion": "Asked by: {{asker}}"
+  },
+  "helpDashboard": {
+    "title": "Help & Support Center",
+    "subtitle": "Find answers to common farming questions and get expert advice",
+    "totalQuestions": "Total Questions",
+    "answered": "Answered",
+    "resolutionRate": "Resolution Rate",
+    "categories": "Categories",
+    "recentQA": "Recent Q&A",
+    "popularCategories": "Popular Categories",
+    "quickTips": "Quick Tips",
+    "frequentlyAsked": "Frequently Asked Questions",
+    "searchPlaceholder": "Search questions and answers...",
+    "allCategories": "All Categories",
+    "noResults": "No questions found matching your search.",
+    "tryDifferent": "Try different keywords or browse all categories.",
+    "questionCategories": "Question Categories",
+    "answeredBy": "Answered by",
+    "on": "on"
+  },
+  "expertDashboard": {
+    "title": "Expert Dashboard",
+    "questionsAnswered": "Questions Answered",
+    "articlesPublished": "Articles Published",
+    "farmersHelped": "Farmers Helped",
+    "expertRating": "Expert Rating",
+    "answerQuestions": "Answer Questions",
+    "awaitingExpertise": "Questions Awaiting Your Expertise",
+    "myArticles": "My Articles",
+    "createContent": "Create Content",
+    "consultations": "Consultations",
+    "provideAnswer": "Provide your expert answer...",
+    "submitAnswer": "Submit Answer",
+    "cancel": "Cancel",
+    "writeArticle": "Write Article",
+    "createDetailedArticles": "Create detailed articles on farming techniques, crop management, and best practices.",
+    "recordVideo": "Record Video",
+    "recordTutorials": "Record video tutorials and demonstrations for complex farming procedures.",
+    "shareImages": "Share Images",
+    "uploadPhotos": "Upload photos of crop diseases, successful farming techniques, and equipment.",
+    "createInfographics": "Create Infographics",
+    "designVisualGuides": "Design visual guides for crop cycles, pest identification, and farming calendars.",
+    "startWriting": "Start Writing",
+    "recordVideoBtn": "Record Video",
+    "uploadImages": "Upload Images",
+    "designInfographic": "Design Infographic",
+    "scheduledConsultations": "Scheduled Consultations",
+    "joinCall": "Join Call",
+    "reschedule": "Reschedule",
+    "viewNotes": "View Notes",
+    "scheduleConsultation": "Schedule New Consultation",
+    "writeNewArticle": "Write New Article"
+  },
+  "farmerDashboard": {
+    "title": "My Farm Dashboard",
+    "welcome": "Welcome back",
+    "farmOverview": "Farm Overview",
+    "totalArea": "Total Farm Area",
+    "activeCrops": "Active Crops",
+    "upcomingTasks": "Upcoming Tasks",
+    "dueDates": "Due Dates",
+    "overdue": "Overdue",
+    "dueToday": "Due Today",
+    "dueThisWeek": "Due This Week",
+    "dueThisMonth": "Due This Month",
+    "taskCompleted": "Task Completed",
+    "markComplete": "Mark Complete",
+    "viewDetails": "View Details",
+    "addTask": "Add New Task",
+    "cropHealth": "Crop Health Status",
+    "weatherAlerts": "Weather Alerts",
+    "recentActivity": "Recent Activity",
+    "quickActions": "Quick Actions",
+    "askExpert": "Ask an Expert",
+    "viewReports": "View Reports",
+    "manageCrops": "Manage Crops",
+    "scheduleIrrigation": "Schedule Irrigation",
+    "applyFertilizer": "Apply Fertilizer",
+    "pestControl": "Pest Control",
+    "harvestReady": "Harvest Ready",
+    "days": "days",
+    "hectares": "hectares",
+    "marketPrices": "Market Prices",
+    "currentMarketPrices": "Current Market Prices",
+    "price": "Price",
+    "trend": "Trend",
+    "viewDetails": "View Details",
+    "governmentSchemes": "Government Schemes",
+    "governmentSchemesSupport": "Government Schemes & Support",
+    "applyNow": "Apply Now",
+    "checkStatus": "Check Status",
+    "claimBenefits": "Claim Benefits",
+    "eligible": "Eligible",
+    "applied": "Applied",
+    "notApplied": "Not Applied",
+    "languageSelector": "Language",
+    "selectLanguage": "Select Language",
+    "marketPricesData": {
+      "rice": {
+        "name": "Rice",
+        "price": "₹2,200/quintal",
+        "trend": "up",
+        "change": "+5%"
+      },
+      "wheat": {
+        "name": "Wheat",
+        "price": "₹2,400/quintal",
+        "trend": "down",
+        "change": "-2%"
+      },
+      "cotton": {
+        "name": "Cotton",
+        "price": "₹5,800/quintal",
+        "trend": "up",
+        "change": "+8%"
+      }
+    },
+    "governmentSchemesData": {
+      "pmKisan": {
+        "name": "PM-KISAN",
+        "description": "Income support scheme for farmers",
+        "status": "Eligible"
+      },
+      "soilHealthCard": {
+        "name": "Soil Health Card",
+        "description": "Free soil testing and recommendations",
+        "status": "Applied"
+      },
+      "cropInsurance": {
+        "name": "Crop Insurance",
+        "description": "Protection against crop loss",
+        "status": "Not Applied"
+      }
+    },
+    "weatherAlertsData": {
+      "rainAlert": {
+        "type": "rain",
+        "message": "Heavy rainfall expected tomorrow",
+        "title": "Rain Alert"
+      },
+      "temperatureAlert": {
+        "type": "temperature",
+        "message": "Temperature drop expected next week",
+        "title": "Temperature Alert"
+      }
+    },
+    "weatherRecommendations": {
+      "title": "Recommended Actions",
+      "actions": [
+        "Prepare drainage systems for expected rainfall",
+        "Apply protective measures for temperature changes",
+        "Monitor crops for weather-related stress"
+      ]
+    },
+    "farmTasks": {
+      "fertilizer": "Apply nitrogen fertilizer to rice",
+      "diseaseCheck": "Check wheat for rust disease",
+      "landPrep": "Prepare land for next crop",
+      "irrigation": "Irrigate rice fields",
+      "pesticides": "Apply pesticides to wheat"
+    },
+    "taskCategories": {
+      "fertilization": "Fertilization",
+      "diseaseControl": "Disease Control",
+      "landPrep": "Land Preparation",
+      "irrigation": "Irrigation",
+      "pestControl": "Pest Control"
+    }
+  },
+  "adminDashboard": {
+    "title": "Admin Dashboard",
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "totalQuestions": "Total Questions",
+    "answered": "Answered",
+    "pending": "Pending",
+    "cropEntries": "Crop Entries",
+    "overview": "Overview",
+    "userManagement": "User Management",
+    "contentManagement": "Content Management",
+    "questions": "Questions",
+    "name": "Name",
+    "role": "Role",
+    "location": "Location",
+    "joined": "Joined",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "addNewCrop": "Add New Crop",
+    "updateWeatherData": "Update Weather Data",
+    "manageTranslations": "Manage Translations",
+    "cropInformation": "Crop Information",
+    "weatherIntegration": "Weather Integration",
+    "configureAPI": "Configure API",
+    "questionManagement": "Question Management",
+    "assignToExpert": "Assign to Expert",
+    "answer": "Answer"
+  },
+  "weather": {
+    "title": "Weather Report",
+    "location": "Location",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "wind": "Wind Speed",
+    "forecast": "5-Day Forecast"
+  },
+  "voice": {
+    "start": "Start Voice Assistant",
+    "stop": "Stop Voice Assistant",
+    "listening": "Listening...",
+    "speak": "Speak your question"
+  },
+  "crops": {
+    "rice": {
+      "name": "Rice",
+      "description": "Rice is a staple food crop grown in flooded fields called paddies. It's the primary food source for more than half of the world's population.",
+      "growingSeason": "Kharif (June-October)",
+      "soilType": "Clay loam, alluvial soil",
+      "waterRequirement": "High - requires flooded conditions",
+      "temperature": "20-35°C",
+      "rainfall": "100-200 cm annually",
+      "yield": "3-5 tons per hectare",
+      "bestPractices": [
+        "Maintain 5-10 cm water level in fields",
+        "Apply nitrogen fertilizer in split doses",
+        "Control weeds through manual weeding or herbicides",
+        "Monitor for pest attacks like stem borer and leaf folder"
+      ],
+      "diseases": ["Bacterial blight", "Blast disease", "Sheath blight"]
+    },
+    "wheat": {
+      "name": "Wheat",
+      "description": "Wheat is a major cereal grain widely cultivated for its seed, which is a worldwide staple food.",
+      "growingSeason": "Rabi (November-March)",
+      "soilType": "Well-drained loamy soil",
+      "waterRequirement": "Moderate - 40-50 cm",
+      "temperature": "15-25°C",
+      "rainfall": "50-75 cm annually",
+      "yield": "4-6 tons per hectare",
+      "bestPractices": [
+        "Sow seeds at proper depth (4-5 cm)",
+        "Apply phosphorus and potassium fertilizers",
+        "Practice crop rotation",
+        "Irrigate at critical growth stages"
+      ],
+      "diseases": ["Rust diseases", "Powdery mildew", "Loose smut"]
+    },
+    "cotton": {
+      "name": "Cotton",
+      "description": "Cotton is a soft, fluffy staple fiber that grows in a boll around the seeds of the cotton plant.",
+      "growingSeason": "Kharif (May-October)",
+      "soilType": "Black cotton soil, well-drained",
+      "waterRequirement": "Moderate - 60-80 cm",
+      "temperature": "25-35°C",
+      "rainfall": "50-100 cm annually",
+      "yield": "2-3 tons per hectare",
+      "bestPractices": [
+        "Plant in rows with proper spacing",
+        "Apply balanced NPK fertilizers",
+        "Control bollworms with integrated pest management",
+        "Harvest when bolls are fully open"
+      ],
+      "diseases": ["Bacterial blight", "Fusarium wilt", "Verticillium wilt"]
+    },
+    "tomato": {
+      "name": "Tomato",
+      "description": "Tomatoes are widely grown vegetables that are rich in vitamins and widely used in cooking.",
+      "growingSeason": "Year-round in suitable climates",
+      "soilType": "Well-drained sandy loam",
+      "waterRequirement": "Regular watering - 50-60 cm",
+      "temperature": "20-25°C",
+      "rainfall": "50-75 cm annually",
+      "yield": "20-30 tons per hectare",
+      "bestPractices": [
+        "Provide support with stakes or cages",
+        "Mulch to conserve moisture",
+        "Prune suckers for better fruit production",
+        "Monitor for diseases and apply fungicides when needed"
+      ],
+      "diseases": ["Late blight", "Fusarium wilt", "Bacterial spot"]
+    },
+    "sugarcane": {
+      "name": "Sugarcane",
+      "description": "Sugarcane is a tall perennial grass that is grown for its sweet sap, which is used to produce sugar.",
+      "growingSeason": "Planting: February-March, Harvest: 10-18 months",
+      "soilType": "Deep, fertile, well-drained soil",
+      "waterRequirement": "High - 150-250 cm",
+      "temperature": "20-35°C",
+      "rainfall": "75-150 cm annually",
+      "yield": "60-80 tons per hectare",
+      "bestPractices": [
+        "Plant 3-bud setts at proper spacing",
+        "Apply trash mulching",
+        "Control weeds and pests regularly",
+        "Harvest at proper maturity"
+      ],
+      "diseases": ["Red rot", "Smut", "Rust"]
+    },
+    "maize": {
+      "name": "Maize",
+      "description": "Maize, also known as corn, is a cereal grain that was domesticated by indigenous peoples in Mesoamerica.",
+      "growingSeason": "Kharif (June-September)",
+      "soilType": "Well-drained fertile soil",
+      "waterRequirement": "Moderate - 50-80 cm",
+      "temperature": "20-30°C",
+      "rainfall": "50-100 cm annually",
+      "yield": "4-6 tons per hectare",
+      "bestPractices": [
+        "Sow seeds in rows with proper spacing",
+        "Apply nitrogen fertilizer in split doses",
+        "Practice intercropping with legumes",
+        "Control stem borers and other pests"
+      ],
+      "diseases": ["Downy mildew", "Rust", "Bacterial stalk rot"]
+    },
+    "potato": {
+      "name": "Potato",
+      "description": "Potatoes are starchy tubers that are one of the most important food crops worldwide.",
+      "growingSeason": "Rabi (October-February)",
+      "soilType": "Sandy loam, well-drained",
+      "waterRequirement": "Moderate - 50-70 cm",
+      "temperature": "15-20°C",
+      "rainfall": "50-75 cm annually",
+      "yield": "20-30 tons per hectare",
+      "bestPractices": [
+        "Use certified seed potatoes",
+        "Hill soil around plants as they grow",
+        "Avoid waterlogging",
+        "Control late blight with fungicides"
+      ],
+      "diseases": ["Late blight", "Early blight", "Potato virus Y"]
+    },
+    "soybean": {
+      "name": "Soybean",
+      "description": "Soybeans are legumes that produce oil and protein-rich seeds used for various food products.",
+      "growingSeason": "Kharif (June-September)",
+      "soilType": "Well-drained fertile soil",
+      "waterRequirement": "Moderate - 45-65 cm",
+      "temperature": "20-30°C",
+      "rainfall": "60-100 cm annually",
+      "yield": "2-3 tons per hectare",
+      "bestPractices": [
+        "Inoculate seeds with Rhizobium bacteria",
+        "Practice crop rotation",
+        "Control weeds in early stages",
+        "Harvest when pods are mature"
+      ],
+      "diseases": ["Rust", "Powdery mildew", "Root rot"]
+    },
+    "banana": {
+      "name": "Banana",
+      "description": "Bananas are tropical fruits that grow in bunches on large herbaceous plants.",
+      "growingSeason": "Year-round",
+      "soilType": "Deep, fertile, well-drained soil",
+      "waterRequirement": "High - 120-150 cm",
+      "temperature": "25-30°C",
+      "rainfall": "150-250 cm annually",
+      "yield": "30-40 tons per hectare",
+      "bestPractices": [
+        "Plant suckers from healthy plants",
+        "Provide wind protection",
+        "Apply organic manure regularly",
+        "Control pests like nematodes and weevils"
+      ],
+      "diseases": ["Panama disease", "Sigatoka leaf spot", "Bunchy top virus"]
+    },
+    "mango": {
+      "name": "Mango",
+      "description": "Mango is a tropical fruit known as the 'king of fruits' with sweet, juicy flesh.",
+      "growingSeason": "Flowering: December-February, Harvest: April-June",
+      "soilType": "Well-drained alluvial soil",
+      "waterRequirement": "Moderate - 75-100 cm",
+      "temperature": "24-30°C",
+      "rainfall": "75-250 cm annually",
+      "yield": "10-15 tons per hectare",
+      "bestPractices": [
+        "Prune trees annually",
+        "Apply balanced fertilizers",
+        "Control fruit flies and other pests",
+        "Irrigate during fruit development"
+      ],
+      "diseases": ["Anthracnose", "Powdery mildew", "Dieback"]
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error occurred",
+    "retry": "Retry"
+  }
+}
